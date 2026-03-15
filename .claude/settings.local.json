@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd D:/Projects/portfolio && npm install && npm install three @react-three/fiber @react-three/drei framer-motion 2>&1)",
+      "Bash(cd D:/Projects/portfolio && npm install three @react-three/fiber@8 @react-three/drei@9 framer-motion --legacy-peer-deps 2>&1)",
+      "Bash(cd D:/Projects/portfolio && npm run build 2>&1)",
+      "Bash(cd D:/Projects/portfolio && start cmd /k \"npm run dev\")",
+      "Bash(cd D:/Projects/portfolio && npm install --save-dev gh-pages 2>&1)"
+    ]
+  }
+}
